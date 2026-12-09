@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Solar &amp; Battery Quote | East Coast Electrical and Solar</title>
+<meta name="description" content="Solar and battery systems designed around your power bill and installed by our own licensed electricians. Fraser Coast local, no subcontractors. Get a free quote.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1a2c">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/van-solar-farm.jpg">
+<!--
+  META PIXEL: paste the base pixel code here (PageView only).
+  The "Lead" conversion fires on thank-you.html, which only loads after a completed form.
+-->
+<style>
+/* =========================================================================
+   Tokens. Layout values follow the lander-proportions system:
+   1200 container / 24px gutter / 5.5rem rhythm / 80vh hero.
+   ========================================================================= */
+:root{
+  --maxw:1200px;--gutter:24px;--section:5.5rem;--band:2.6rem;
+  --r-sm:10px;--r-md:15px;--r-lg:30px;--r-pill:100px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --head-h:76px;
+
+  /* brand, sampled from the client's logo */
+  --navy:#1c3a5e;--navy-d:#12273f;--navy-dd:#0b1a2c;
+  --green:#7a9c3e;--green-d:#5e7d2a;--green-soft:#eef5e3;
+  /* the CTA lime: a brighter cut of the brand green so it glows on navy and white */
+  --lime:#a6d843;--lime-2:#8cc12f;--lime-glow:156,206,60;
+  --pain:#d9503a;--pain-soft:#fdeeea;
+  --ink:#0e1d30;--body:#3a4a5d;--muted:#66768a;--line:#e2e8ef;--soft:#f2f5f8;--star:#fbbc04;
+  --head:'Archivo',system-ui,sans-serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 12px)}
+body{font-family:var(--sans);font-size:1rem;line-height:1.6;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);color:var(--ink);letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(1.85rem,3.6vw,2.85rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter)}
+section{padding:var(--section) 0}
+.band{padding:var(--band) 0}
+.sec-head{max-width:44rem;margin:0 auto 3rem;text-align:center}
+.sec-head p{margin-top:1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font:700 .74rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--green-d);margin-bottom:1rem}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.sec-head .eyebrow::after{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.lead{font-size:clamp(1rem,1.6vw,1.16rem);color:var(--body)}
+.soft{background:var(--soft)}
+svg.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* =========================================================================
+   Buttons. The primary CTA glows and pulses so it reads as "the next step".
+   ========================================================================= */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:1rem 1.9rem;border-radius:var(--r-sm);font:800 1rem/1.2 var(--sans);letter-spacing:.01em;text-decoration:none;border:0;cursor:pointer;transition:transform .2s var(--ease),background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-cta{color:#0b1a2c;background:linear-gradient(180deg,var(--lime) 0%,var(--lime-2) 100%);overflow:hidden;isolation:isolate;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 10px 26px -8px rgba(var(--lime-glow),.95),0 0 22px rgba(var(--lime-glow),.45),0 0 0 0 rgba(var(--lime-glow),.55);
+  animation:glow 2.4s ease-in-out infinite}
+.btn-cta::after{content:"";position:absolute;inset:0 auto 0 -70%;width:45%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:shine 3.8s var(--ease) infinite}
+.btn-cta:hover{transform:translateY(-2px);background:linear-gradient(180deg,#b3e451 0%,#97cd36 100%)}
+.btn-cta .i{transition:transform .25s var(--ease)}
+.btn-cta:hover .i{transform:translateX(4px)}
+@keyframes glow{
+  0%,100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 10px 26px -8px rgba(var(--lime-glow),.95),0 0 18px rgba(var(--lime-glow),.40),0 0 0 0 rgba(var(--lime-glow),.55)}
+  50%{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 30px -6px rgba(var(--lime-glow),1),0 0 38px rgba(var(--lime-glow),.75),0 0 0 9px rgba(var(--lime-glow),0)}
+}
+@keyframes shine{0%,55%{left:-70%}100%{left:130%}}
+.btn-line{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-block{width:100%}
+
+/* =========================================================================
+   Header (fixed, sits inside the hero's top padding)
+   ========================================================================= */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;background:#fff;height:var(--head-h);border-bottom:1px solid transparent;transition:box-shadow .25s,border-color .25s}
+.top.scrolled{border-color:var(--line);box-shadow:0 8px 30px -16px rgba(11,26,44,.35)}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;flex:none}
+.logo img{height:60px;width:auto;object-fit:contain;object-position:left center}
+.top-right{display:flex;align-items:center;gap:1.4rem}
+.top-note{font-size:.86rem;color:var(--muted);line-height:1.35;text-align:right}
+.top-note b{display:block;color:var(--ink);font-weight:700}
+.top-phone{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;font:800 1.05rem/1 var(--sans);color:var(--navy);text-decoration:none;white-space:nowrap}
+.top-phone .ic{width:38px;height:38px;border-radius:50%;background:var(--green-soft);color:var(--green-d);display:grid;place-items:center}
+.top .btn{min-height:48px;padding:.75rem 1.3rem;font-size:.95rem}
+
+/* =========================================================================
+   Hero: 80vh so the trust strip peeks below. VSL left, form right.
+   ========================================================================= */
+.hero{min-height:80vh;min-height:80svh;padding:calc(var(--head-h) + 1.9rem) 0 1.9rem;display:flex;align-items:center;position:relative;overflow:hidden;color:#c9d5e3;
+  background:
+    radial-gradient(60rem 30rem at 85% 10%,rgba(122,156,62,.22),transparent 60%),
+    linear-gradient(100deg,rgba(11,26,44,.97) 0%,rgba(11,26,44,.93) 48%,rgba(18,39,63,.86) 100%),
+    url(images/solar-farm-ute.jpg) center/cover no-repeat,var(--navy-dd)}
+.hero>.wrap{width:100%}
+.hero-split>*,.two-col>*,.calc>*,.prob>*{min-width:0}
+.hero-split{display:grid;grid-template-columns:1.32fr .8fr;gap:2.6rem;align-items:center}
+.hero .eyebrow{color:var(--lime);margin-bottom:.8rem}
+.hero h1{font-size:clamp(2.1rem,3.3vw,3.1rem);font-weight:900;color:#fff;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero-sub{margin-top:.7rem;font-size:clamp(1rem,1.3vw,1.08rem);color:#c3cfdd}
+.hero-sub b{color:#fff;font-weight:600}
+.video{position:relative;margin-top:1.3rem;aspect-ratio:16/9;border-radius:var(--r-md);overflow:hidden;background:#000;box-shadow:0 30px 60px -24px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-facade{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:none;color:#fff}
+.video-facade img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.video-facade::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,44,.05) 40%,rgba(11,26,44,.85))}
+.video-facade:hover img{transform:scale(1.03)}
+.play{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--lime);display:grid;place-items:center;z-index:2;box-shadow:0 0 0 0 rgba(var(--lime-glow),.6);animation:ring 2s ease-out infinite}
+.play svg{width:30px;height:30px;fill:#0b1a2c;margin-left:4px}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(var(--lime-glow),.6)}100%{box-shadow:0 0 0 22px rgba(var(--lime-glow),0)}}
+.video-cap{position:absolute;left:1.1rem;right:1.1rem;bottom:.95rem;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:700;font-size:.95rem;text-align:left}
+.video-cap small{display:inline-flex;align-items:center;gap:.35rem;font:700 .7rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:.45rem .65rem;border-radius:var(--r-pill);white-space:nowrap}
+.video-cap small i{width:7px;height:7px;border-radius:50%;background:#ff4d4d;display:block}
+.video-note{display:none;position:absolute;inset:auto 0 0 0;z-index:3;background:var(--pain);color:#fff;font-size:.85rem;padding:.6rem .9rem}
+.proof{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1.2rem;margin-top:.9rem;font-size:.88rem;font-weight:600;color:#dbe4ee}
+.proof span{display:inline-flex;align-items:center;gap:.45rem}
+.proof .i{color:var(--lime);width:1.1em;height:1.1em}
+.stars{display:inline-flex;gap:2px;color:var(--star)}
+.stars svg{width:15px;height:15px;fill:currentColor}
+
+/* ---------- lead form ---------- */
+.form-card{background:#fff;border-radius:var(--r-md);box-shadow:0 40px 80px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.06);overflow:hidden;color:var(--body)}
+.form-top{padding:1.4rem 1.6rem 1.1rem;border-top:5px solid var(--lime);background:linear-gradient(180deg,var(--green-soft),#fff)}
+.form-top h2{font-size:1.45rem;font-weight:900}
+.form-top p{font-size:.9rem;color:var(--muted);margin-top:.25rem;display:flex;align-items:center;gap:.4rem}
+.form-top p .i{color:var(--green)}
+.progress{display:flex;align-items:center;gap:.8rem;margin-top:.9rem;font:700 .72rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--green-d)}
+.progress-bar{flex:1;height:6px;border-radius:6px;background:#dfe7d2;overflow:hidden}
+.progress-bar i{display:block;height:100%;width:33.3%;background:linear-gradient(90deg,var(--green),var(--lime));border-radius:6px;transition:width .45s var(--ease)}
+form{padding:1.15rem 1.6rem 1.35rem}
+.step{display:none}
+.step.active{display:block;animation:stepIn .35s var(--ease)}
+@keyframes stepIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.q{display:block;font-weight:700;color:var(--ink);font-size:.98rem;margin-bottom:.6rem}
+.step-row{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.back{background:none;border:0;color:var(--muted);font:600 .88rem var(--sans);cursor:pointer;min-height:44px;padding:0 .2rem}
+.back:hover{color:var(--navy)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.tile,.pill{position:relative;display:block;cursor:pointer}
+.tile input,.pill input{position:absolute;opacity:0;width:1px;height:1px;font-size:16px}
+.tile>span{display:flex;align-items:center;gap:.7rem;min-height:66px;padding:.7rem .85rem;border:1.5px solid var(--line);border-radius:var(--r-sm);font-weight:700;font-size:.93rem;line-height:1.25;color:var(--ink);transition:border-color .2s,background .2s,box-shadow .2s}
+.tile .ti{width:38px;height:38px;border-radius:9px;background:var(--soft);color:var(--navy);display:grid;place-items:center;flex:none;transition:background .2s,color .2s}
+.tile:hover>span,.pill:hover span{border-color:#b9c7a3}
+.tile input:checked+span,.pill input:checked+span{border-color:var(--green);background:var(--green-soft);box-shadow:0 0 0 3px rgba(122,156,62,.18)}
+.tile input:checked+span .ti{background:var(--green);color:#fff}
+.tile input:focus-visible+span,.pill input:focus-visible+span{outline:3px solid rgba(122,156,62,.5);outline-offset:2px}
+.pills{display:grid;gap:.5rem}
+.pills.p4{grid-template-columns:repeat(4,1fr)}
+.pills.p2{grid-template-columns:1fr 1fr}
+.pill span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:.4rem .5rem;border:1.5px solid var(--line);border-radius:var(--r-sm);font-weight:700;font-size:.9rem;line-height:1.2;color:var(--ink);transition:border-color .2s,background .2s,box-shadow .2s}
+.gap{height:1rem}
+.field label{display:block;font-weight:600;font-size:.85rem;color:var(--ink);margin-bottom:.3rem}
+.field label small{font-weight:500;color:var(--muted)}
+input[type=text],input[type=tel],input[type=email]{width:100%;min-height:50px;font:500 16px var(--sans);color:var(--ink);padding:.7rem .9rem;border:1.5px solid var(--line);border-radius:var(--r-sm);background:#fff;transition:border-color .2s,box-shadow .2s}
+input[type=text]:focus,input[type=tel]:focus,input[type=email]:focus{outline:0;border-color:var(--green);box-shadow:0 0 0 3px rgba(122,156,62,.2)}
+.field.invalid input{border-color:var(--pain)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.two+.two{margin-top:.7rem}
+.err{display:none;color:var(--pain);font-size:.84rem;font-weight:600;margin-top:.45rem}
+.err.show{display:block}
+.note{display:none;margin-top:.6rem;padding:.6rem .8rem;border-radius:var(--r-sm);background:#fff7e6;color:#7a5200;font-size:.84rem;line-height:1.45}
+.note.show{display:block}
+form .btn{margin-top:1rem}
+.form-foot{display:flex;align-items:center;justify-content:center;gap:.45rem;margin-top:.75rem;font-size:.8rem;color:var(--muted);text-align:center}
+.form-foot .i{width:1em;height:1em}
+
+/* =========================================================================
+   Trust band (the strip that peeks under the hero)
+   ========================================================================= */
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:auto 1fr;gap:2.4rem;align-items:center}
+.trust-label{font:700 .74rem/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);max-width:11rem}
+.trust-row{display:flex;align-items:center;justify-content:space-between;gap:1.4rem;flex-wrap:wrap}
+.trust-row .acc{height:46px;width:auto}
+.brands{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.brands img{height:40px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.brands img:hover{filter:none;opacity:1}
+
+/* =========================================================================
+   Problem
+   ========================================================================= */
+.prob{display:grid;grid-template-columns:1fr 2.1fr;gap:3.4rem;align-items:center}
+.prob-copy p{margin-top:1rem}
+.prob-copy .btn{margin-top:1.6rem}
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.pain{background:#fff;border-radius:var(--r-md);padding:1.7rem 1.5rem;border:1px solid var(--line);box-shadow:0 18px 40px -30px rgba(11,26,44,.35);position:relative;overflow:hidden}
+.pain::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--pain)}
+.pain .pi{width:52px;height:52px;border-radius:12px;background:var(--pain-soft);color:var(--pain);display:grid;place-items:center;margin-bottom:1.1rem}
+.pain .pi .i{width:26px;height:26px}
+.pain p{margin-top:.55rem;font-size:.95rem}
+.pain .num{position:absolute;right:1.2rem;top:1rem;font:900 2.6rem/1 var(--head);color:#eef1f5}
+
+/* two-column feature */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3.4rem;align-items:center}
+.media{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-md);box-shadow:0 30px 60px -34px rgba(11,26,44,.55)}
+.media img{width:100%;height:100%;object-fit:cover}
+.xlist{list-style:none;margin-top:1.4rem;display:grid;gap:.8rem}
+.xlist li{display:flex;gap:.8rem;align-items:flex-start;font-weight:500;color:var(--ink)}
+.xlist .xi{width:28px;height:28px;border-radius:50%;background:var(--pain-soft);color:var(--pain);display:grid;place-items:center;flex:none;margin-top:-1px}
+.xlist .xi .i{width:15px;height:15px;stroke-width:3}
+.pivot{margin-top:1.8rem;padding:1.2rem 1.3rem;border-left:4px solid var(--green);background:var(--green-soft);border-radius:0 var(--r-sm) var(--r-sm) 0;color:var(--ink);font-weight:500}
+.pivot b{color:var(--green-d)}
+
+/* =========================================================================
+   Offer
+   ========================================================================= */
+.offer{background:#fff;border-radius:var(--r-md);border:2px solid var(--navy);box-shadow:0 30px 60px -36px rgba(11,26,44,.5);overflow:hidden}
+.offer-head{background:var(--navy);color:#fff;padding:1rem 1.6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.offer-head b{font:800 1.05rem/1.2 var(--head);letter-spacing:-.01em}
+.offer-head span{font:700 .7rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:#0b1a2c;padding:.45rem .6rem;border-radius:var(--r-pill);white-space:nowrap}
+.olist{list-style:none;padding:1.3rem 1.6rem .4rem;display:grid;gap:1rem}
+.olist li{display:flex;gap:.85rem;align-items:flex-start}
+.olist .ci{width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none;margin-top:1px}
+.olist .ci .i{width:15px;height:15px;stroke-width:3}
+.olist b{display:block;color:var(--ink);font-weight:700;line-height:1.35}
+.olist small{display:block;font-size:.9rem;color:var(--body);line-height:1.5;margin-top:.15rem}
+.offer-cta{padding:1rem 1.6rem 1.5rem}
+.offer-cta p{font-size:.84rem;color:var(--muted);text-align:center;margin-top:.7rem}
+.badge{position:absolute;left:1rem;bottom:1rem;display:flex;align-items:center;gap:.7rem;background:rgba(255,255,255,.96);border-radius:var(--r-sm);padding:.75rem 1rem;box-shadow:0 12px 30px -12px rgba(0,0,0,.4);font-size:.86rem;line-height:1.3;color:var(--body);max-width:calc(100% - 2rem)}
+.badge b{display:block;color:var(--ink);font-size:.95rem}
+.badge .bi{width:40px;height:40px;border-radius:10px;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+
+/* mosaic: 4 cols x 2 rows = 8 cells. wide(2) + tall(2) + 4 singles = 8. */
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin:4.2rem 0 1.4rem}
+.gal-head h3{font-size:1.5rem}
+.gal-head p{color:var(--muted);font-size:.95rem}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:1rem}
+.gal-grid .wide{grid-column:span 2}
+.gal-grid .tall{grid-row:span 2}
+.gal-grid figure{position:relative;overflow:hidden;border-radius:var(--r-md)}
+.gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.gal-grid figure:hover img{transform:scale(1.05)}
+.gal-grid figcaption{position:absolute;left:.8rem;bottom:.8rem;font:700 .78rem/1 var(--sans);color:#fff;background:rgba(11,26,44,.72);backdrop-filter:blur(4px);padding:.5rem .7rem;border-radius:var(--r-pill)}
+
+/* =========================================================================
+   Calculator
+   ========================================================================= */
+.calc-sec{background:
+    radial-gradient(50rem 26rem at 12% 0%,rgba(122,156,62,.2),transparent 60%),
+    linear-gradient(180deg,rgba(11,26,44,.96),rgba(11,26,44,.98)),
+    url(images/roof-panels.jpg) center/cover no-repeat,var(--navy-dd);color:#c3cfdd}
+.calc-sec h2{color:#fff}
+.calc-sec .eyebrow{color:var(--lime)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:3.4rem;align-items:center}
+.calc-in{margin-top:1.8rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-md);padding:1.5rem}
+.calc-in label.big{display:block;font-weight:700;color:#fff;margin-bottom:.6rem}
+.money{position:relative}
+.money span{position:absolute;left:1rem;top:50%;transform:translateY(-50%);font:800 1.6rem/1 var(--head);color:var(--lime)}
+.money input[type=text]{min-height:64px;padding-left:2.4rem;font:800 1.7rem/1 var(--head);color:#fff;background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.2)}
+.money input[type=text]:focus{border-color:var(--lime);box-shadow:0 0 0 3px rgba(var(--lime-glow),.25)}
+.money em{position:absolute;right:1rem;top:50%;transform:translateY(-50%);font-style:normal;font-size:.85rem;color:#8ea0b5}
+input[type=range]{width:100%;margin-top:1.1rem;height:28px;font-size:16px;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--lime) var(--fill,30%),rgba(255,255,255,.16) var(--fill,30%))}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:rgba(255,255,255,.16)}
+input[type=range]::-moz-range-progress{height:8px;border-radius:8px;background:var(--lime)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--lime);margin-top:-9px;box-shadow:0 0 16px rgba(var(--lime-glow),.7)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:5px solid var(--lime)}
+.range-lbl{display:flex;justify-content:space-between;font-size:.78rem;color:#8ea0b5;margin-top:.3rem}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-top:1.3rem;background:rgba(0,0,0,.25);padding:.35rem;border-radius:12px}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;font-size:16px}
+.seg span{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:48px;border-radius:9px;font-weight:700;font-size:.92rem;color:#b5c3d3;transition:background .2s,color .2s}
+.seg input:checked+span{background:#fff;color:var(--navy-dd)}
+.seg input:focus-visible+span{outline:3px solid rgba(var(--lime-glow),.6)}
+.calc-out{background:#fff;color:var(--body);border-radius:var(--r-md);padding:1.8rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.bars{display:grid;gap:1rem}
+.bar-row .bl{display:flex;justify-content:space-between;font-size:.88rem;font-weight:600;color:var(--ink);margin-bottom:.35rem}
+.bar-row .bl b{font-weight:800}
+.bar{height:16px;border-radius:8px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:8px;transition:width .6s var(--ease)}
+.bar.now i{width:100%;background:linear-gradient(90deg,#f0846f,var(--pain))}
+.bar.new i{background:linear-gradient(90deg,var(--green),var(--lime))}
+.save{margin-top:1.5rem;padding:1.3rem;border-radius:var(--r-sm);background:var(--green-soft);text-align:center}
+.save small{display:block;font:700 .74rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--green-d)}
+.save strong{display:block;font:900 clamp(2.4rem,5vw,3.4rem)/1.05 var(--head);color:var(--ink);letter-spacing:-.03em;margin:.4rem 0 .2rem}
+.save strong span{font-size:.4em;letter-spacing:0;color:var(--muted);font-weight:700}
+.save p{font-size:.92rem;color:var(--body)}
+.save p b{color:var(--ink)}
+.rec{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem;align-items:center;font-size:.86rem;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .75rem;border-radius:var(--r-pill);background:var(--soft);color:var(--ink);font-weight:700;font-size:.86rem}
+.chip .i{color:var(--green);width:1em;height:1em}
+.calc-out .btn{margin-top:1.3rem}
+.fine{font-size:.76rem;line-height:1.5;color:#8ea0b5;margin-top:1rem}
+.calc-out .fine{color:var(--muted)}
+
+/* =========================================================================
+   Benefits
+   ========================================================================= */
+.ben-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 1.8rem;margin-top:2rem}
+.ben{display:flex;gap:.95rem;align-items:flex-start}
+.ben .bi{width:46px;height:46px;border-radius:12px;background:var(--green-soft);color:var(--green-d);display:grid;place-items:center;flex:none}
+.ben .bi .i{width:23px;height:23px}
+.ben p{font-size:.92rem;margin-top:.25rem}
+.media.tall-crop img{object-position:center 30%}
+
+/* =========================================================================
+   Process
+   ========================================================================= */
+.cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.stepc{position:relative;background:#fff;border-radius:var(--r-md);padding:1.7rem 1.4rem 1.5rem;border:1px solid var(--line)}
+.stepc .n{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:900 1.15rem/1 var(--head);margin-bottom:1.1rem;box-shadow:0 0 0 6px #e4ebf3}
+.stepc:first-child .n{background:var(--lime);color:#0b1a2c;box-shadow:0 0 0 6px rgba(var(--lime-glow),.25)}
+.stepc p{font-size:.93rem;margin-top:.5rem}
+.stepc:not(:last-child)::after{content:"";position:absolute;top:2.95rem;right:-1.2rem;width:1.2rem;height:2px;background:repeating-linear-gradient(90deg,var(--green) 0 5px,transparent 5px 9px)}
+.center-cta{text-align:center;margin-top:2.6rem}
+.center-cta p{font-size:.88rem;color:var(--muted);margin-top:.5rem}
+.center-cta p a{display:inline-flex;align-items:center;min-height:44px;padding:0 .2rem;color:var(--navy)}
+
+/* =========================================================================
+   Reviews
+   ========================================================================= */
+.rev{display:grid;grid-template-columns:.8fr 3fr;gap:2.6rem;align-items:start}
+.rev-aside{position:sticky;top:calc(var(--head-h) + 1.5rem)}
+.rev-aside p{margin-top:.9rem}
+.gbadge{margin-top:1.6rem;display:flex;align-items:center;gap:.8rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--r-md);background:#fff;box-shadow:0 16px 36px -28px rgba(11,26,44,.4)}
+.gbadge svg.g{width:34px;height:34px;flex:none}
+.gbadge b{display:block;font:800 1.1rem/1.1 var(--head);color:var(--ink)}
+.gbadge small{font-size:.8rem;color:var(--muted)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:1.5rem;display:flex;flex-direction:column;gap:.9rem;box-shadow:0 16px 36px -30px rgba(11,26,44,.4)}
+.rcard blockquote{font-size:.95rem;color:var(--ink);line-height:1.6}
+.rwho{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line)}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:800 .95rem/1 var(--head);color:#fff;flex:none}
+.rwho b{display:block;color:var(--ink);font-size:.92rem;line-height:1.2}
+.rwho small{display:flex;align-items:center;gap:.3rem;font-size:.78rem;color:var(--muted)}
+.rwho small svg{width:13px;height:13px}
+.rtag{font:700 .68rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--green-d);background:var(--green-soft);padding:.4rem .55rem;border-radius:var(--r-pill);align-self:flex-start}
+
+/* =========================================================================
+   FAQ
+   ========================================================================= */
+.faq{max-width:46rem;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:.7rem;transition:box-shadow .2s}
+.faq details[open]{box-shadow:0 16px 36px -28px rgba(11,26,44,.45);border-color:#cfd9e4}
+.faq summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.2rem;font-weight:700;color:var(--ink);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .i{color:var(--green);transition:transform .3s var(--ease)}
+.faq details[open] summary .i{transform:rotate(180deg)}
+.faq details p{padding:0 1.2rem 1.15rem;font-size:.96rem}
+
+/* =========================================================================
+   Final CTA: navy panel cut on a diagonal into a job photo
+   ========================================================================= */
+.final{position:relative;padding:0;background:var(--navy-dd);overflow:hidden}
+.final-img{position:absolute;inset:0 0 0 45%}
+.final-img img{width:100%;height:100%;object-fit:cover}
+.final::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,var(--navy-dd) 0%,var(--navy) 100%);clip-path:polygon(0 0,62% 0,52% 100%,0 100%)}
+.final::after{content:"";position:absolute;inset:0;z-index:1;background:var(--lime);clip-path:polygon(62% 0,63.2% 0,53.2% 100%,52% 100%)}
+.final .wrap{position:relative;z-index:2;padding-top:var(--section);padding-bottom:var(--section)}
+.final-copy{max-width:31rem;color:#c3cfdd}
+.final-copy h2{color:#fff}
+.final-copy .eyebrow{color:var(--lime)}
+.final-copy p{margin-top:1rem}
+.final-btns{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+
+/* =========================================================================
+   Footer
+   ========================================================================= */
+footer{background:#081422;color:#8ea0b5;font-size:.9rem;padding:3.6rem 0 0}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.4rem}
+.foot img{height:92px;width:auto;object-fit:contain;object-position:left}
+.foot h4{font:700 .74rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-bottom:1rem}
+.foot ul{list-style:none;display:grid;gap:.55rem}
+.foot li{display:flex;gap:.6rem;align-items:flex-start}
+.foot li .i{color:var(--lime);margin-top:.15rem;width:1.05em;height:1.05em}
+.foot a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-.6rem 0;font-weight:700;color:#fff}
+.foot-base a{display:inline-flex;align-items:center;min-height:44px}
+.foot-base{align-items:center}
+.foot a:hover{color:#fff}
+.foot p{margin-top:1rem;max-width:22rem}
+.foot-base{margin-top:2.8rem;border-top:1px solid rgba(255,255,255,.08);padding:1.2rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+.foot-base a{text-decoration:underline;text-underline-offset:2px}
+
+/* mobile sticky action bar */
+.mbar{display:none}
+.mbar.hide{pointer-events:none}
+
+/* =========================================================================
+   Motion
+   ========================================================================= */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.no-anim .reveal{transition:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+/* Desktop: the video fills its column but is capped by viewport height, so it
+   never pushes the hero past 80vh. --vid-off = header + hero padding + headline. */
+@media (min-width:961px){
+  :root{--vid-off:342px;--vid-extra:0px}
+  .hero-copy .video{width:min(100%,calc((80vh - var(--vid-off) - var(--vid-extra)) * 16 / 9))}
+}
+@media (min-width:961px) and (max-width:1100px){
+  .hero-split{grid-template-columns:1.1fr .9fr}
+  :root{--vid-extra:45px}
+}
+
+/* =========================================================================
+   Short desktop screens: the hero copy column is the tallest thing,
+   so tighten before the peek is lost.
+   ========================================================================= */
+@media (min-width:961px) and (max-height:880px){
+  .hero{padding:calc(var(--head-h) + 1.1rem) 0 1.1rem}
+  .hero-split{gap:2.2rem}
+  .video{margin-top:1.1rem}
+  :root{--vid-off:312px}
+  .proof{margin-top:.7rem}
+  .form-top{padding:1.15rem 1.5rem .9rem}
+  form{padding:1rem 1.5rem 1.15rem}
+}
+@media (min-width:961px) and (max-height:820px){
+  :root{--head-h:68px}
+  .logo img{height:52px}
+  .hero h1{font-size:clamp(2rem,2.75vw,2.45rem)}
+  .hero-sub{margin-top:.6rem;font-size:.98rem}
+  .hero .eyebrow{margin-bottom:.6rem}
+  :root{--vid-off:246px}
+  .form-top h2{font-size:1.3rem}
+  .tile>span{min-height:58px}
+  .proof{font-size:.82rem;gap:.4rem 1rem}
+  .proof>span:last-child{display:none}
+}
+
+/* =========================================================================
+   Responsive
+   ========================================================================= */
+@media (max-width:1060px){
+  .top-note{display:none}
+  .rev{grid-template-columns:1fr}
+  .rev-aside{position:static;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:end}
+  .rev-aside .gbadge{margin-top:0}
+}
+@media (max-width:960px){
+  .hero{min-height:0;padding:calc(var(--head-h) + 1.8rem) 0 3rem}
+  .hero-split{grid-template-columns:1fr;gap:2rem}
+  .hero-form{max-width:560px;width:100%;margin:0 auto}
+  .two-col,.calc{grid-template-columns:1fr;gap:2.2rem}
+  .two-col .media{order:-1}
+  .prob{grid-template-columns:1fr;gap:2rem}
+  .cards-4{grid-template-columns:repeat(2,1fr)}
+  .stepc:not(:last-child)::after{display:none}
+  .trust .wrap{grid-template-columns:1fr;gap:1rem;text-align:center}
+  .trust-label{max-width:none}
+  .trust-row{justify-content:center}
+  .brands{justify-content:center}
+  .final-img{inset:auto 0 0 0;height:240px;position:relative}
+  .final::before{clip-path:none;bottom:240px}
+  .final::after{display:none}
+  .final .wrap{padding-bottom:3rem}
+}
+@media (max-width:900px){
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+  :root{--head-h:64px}
+  .logo img{height:50px}
+  .top-phone .num{display:none}
+  .top-phone .ic{width:46px;height:46px}
+  .top .btn{display:none}
+  .btn{min-height:48px}
+  .mbar{display:grid;grid-template-columns:1fr 1.6fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-top:1px solid var(--line);box-shadow:0 -10px 30px -14px rgba(11,26,44,.35);transition:transform .3s var(--ease)}
+  .mbar.hide{transform:translateY(110%)}
+  .bar-item{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:56px;border-radius:var(--r-sm);font-weight:800;font-size:.98rem;text-decoration:none}
+  .bar-call{background:var(--soft);color:var(--navy);border:1.5px solid var(--line)}
+  .bar-item.btn-cta{padding:0 1rem}
+  body{padding-bottom:84px}
+  .rev-aside{grid-template-columns:1fr}
+  .rev-aside .gbadge{margin-top:.4rem}
+}
+@media (max-width:620px){
+  .cards-3,.rev-grid{grid-template-columns:1fr}
+  .gal-head{flex-direction:column;align-items:flex-start}
+  .final-btns .btn{width:100%}
+  .offer-head{flex-direction:column;align-items:flex-start;gap:.5rem}
+}
+@media (max-width:520px){
+  :root{--section:4rem}
+  .cards-4{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:1fr;grid-auto-rows:220px}
+  .gal-grid .wide,.gal-grid .tall{grid-column:auto;grid-row:auto}
+  .pills.p4{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr}
+  form{padding:1rem 1.1rem 1.2rem}
+  .form-top{padding:1.2rem 1.1rem .9rem}
+  .ben-grid{grid-template-columns:1fr}
+  .video-cap{font-size:.85rem}
+  .play{width:70px;height:70px}
+  .foot{grid-template-columns:1fr}
+  .brands{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem;width:100%}
+  .brands img{height:auto;width:100%;max-height:36px}
+  .eyebrow{letter-spacing:.12em}
+  .trust-row .acc{height:auto;width:100%;max-width:360px}
+}
+@media (max-width:420px){
+  .tile>span{gap:.55rem;padding:.6rem .65rem;font-size:.88rem}
+  .tile .ti{width:32px;height:32px}
+  .calc-out{padding:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 10.5v3M10 10.5v3M14 10.5v3"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></symbol>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="East Coast Electrical and Solar">
+      <img src="images/logo.png" alt="East Coast Electrical and Solar" width="697" height="599">
+    </a>
+    <div class="top-right">
+      <div class="top-note"><b>Free solar &amp; battery quotes</b>Fraser Coast &amp; surrounds</div>
+      <a class="top-phone" href="tel:1300239998" data-track="call_header" aria-label="Call 1300 239 998">
+        <span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><span class="num">1300 239 998</span>
+      </a>
+      <a class="btn btn-cta" href="#quote" data-track="cta_header">Get my free quote <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-split">
+
+      <div class="hero-copy">
+        <span class="eyebrow">Fraser Coast solar &amp; battery installers</span>
+        <h1>Make your roof pay <em>your power bill.</em></h1>
+        <p class="hero-sub">Sized to your actual bill. Installed by <b>our own licensed electricians</b>, not subbies.</p>
+
+        <!-- VSL: paste the YouTube/Vimeo/Wistia embed URL into data-video. The iframe loads on click so the page stays fast for ad traffic. -->
+        <div class="video" data-video="https://www.youtube-nocookie.com/embed/YOUR_VIDEO_ID">
+          <button class="video-facade" type="button" aria-label="Play video: how solar and battery cuts your power bill">
+            <img src="images/van-solar-farm.jpg" alt="East Coast Electrical and Solar van at a solar farm at sunset" width="1400" height="1050" fetchpriority="high">
+            <span class="play"><svg><use href="#i-play"/></svg></span>
+            <span class="video-cap"><span>Watch first: what a good solar quote looks like</span><small><i></i>Video</small></span>
+          </button>
+          <div class="video-note" role="status">Add the VSL embed URL to <code>data-video</code> to enable playback.</div>
+        </div>
+
+      </div>
+
+      <div class="hero-form" id="quote">
+        <div class="form-card">
+          <div class="form-top">
+            <h2>Get your free solar quote</h2>
+            <p><svg class="i"><use href="#i-clock"/></svg>3 quick questions. Takes about 30 seconds.</p>
+            <div class="progress"><span id="stepLabel">Step 1 of 3</span><div class="progress-bar"><i id="bar"></i></div></div>
+          </div>
+
+          <form id="leadForm" novalidate>
+            <!-- STEP 1: what they want (auto-advances) -->
+            <div class="step active" data-step="1">
+              <span class="q" id="q1">What are you interested in?</span>
+              <div class="tiles" role="radiogroup" aria-labelledby="q1">
+                <label class="tile"><input type="radio" name="interest" value="Solar panels"><span><span class="ti"><svg class="i"><use href="#i-sun"/></svg></span>Solar panels</span></label>
+                <label class="tile"><input type="radio" name="interest" value="Solar + battery"><span><span class="ti"><svg class="i"><use href="#i-zap"/></svg></span>Solar + battery</span></label>
+                <label class="tile"><input type="radio" name="interest" value="Battery for existing solar"><span><span class="ti"><svg class="i"><use href="#i-battery"/></svg></span>Add a battery to my solar</span></label>
+                <label class="tile"><input type="radio" name="interest" value="Not sure"><span><span class="ti"><svg class="i"><use href="#i-help"/></svg></span>Not sure, advise me</span></label>
+              </div>
+              <p class="err" id="err1">Please choose an option to continue.</p>
+              <button type="button" class="btn btn-cta btn-block" id="to2">Next step <svg class="i"><use href="#i-arrow"/></svg></button>
+              <p class="form-foot"><svg class="i"><use href="#i-lock"/></svg>Free and no obligation. We never share your details.</p>
+            </div>
+
+            <!-- STEP 2: qualification -->
+            <div class="step" data-step="2">
+              <div class="step-row">
+                <span class="q" id="q2">Your average <u>quarterly</u> power bill?</span>
+                <button type="button" class="back" data-back="1">&larr; Back</button>
+              </div>
+              <div class="pills p4" role="radiogroup" aria-labelledby="q2">
+                <label class="pill"><input type="radio" name="bill" value="Under $400"><span>Under $400</span></label>
+                <label class="pill"><input type="radio" name="bill" value="$400-$700"><span>$400–$700</span></label>
+                <label class="pill"><input type="radio" name="bill" value="$700-$1,000"><span>$700–$1k</span></label>
+                <label class="pill"><input type="radio" name="bill" value="$1,000+"><span>$1,000+</span></label>
+              </div>
+              <div class="gap"></div>
+              <span class="q" id="q3">Do you own the property?</span>
+              <div class="pills p2" role="radiogroup" aria-labelledby="q3">
+                <label class="pill"><input type="radio" name="owner" value="Yes"><span>Yes, I own it</span></label>
+                <label class="pill"><input type="radio" name="owner" value="No"><span>No, I rent</span></label>
+              </div>
+              <p class="note" id="renterNote">Solar needs the owner's approval. Pop your details in anyway and we can talk you (or your landlord) through it.</p>
+              <p class="err" id="err2">Please answer both questions.</p>
+              <button type="button" class="btn btn-cta btn-block" id="to3">Last step <svg class="i"><use href="#i-arrow"/></svg></button>
+            </div>
+
+            <!-- STEP 3: contact -->
+            <div class="step" data-step="3">
+              <div class="step-row">
+                <span class="q">Where should we send your quote?</span>
+                <button type="button" class="back" data-back="2">&larr; Back</button>
+              </div>
+              <div class="two">
+                <div class="field" id="fName"><label for="name">First name</label><input type="text" id="name" name="name" autocomplete="given-name"></div>
+                <div class="field" id="fPost"><label for="postcode">Postcode</label><input type="text" id="postcode" name="postcode" inputmode="numeric" autocomplete="postal-code" maxlength="4" placeholder="e.g. 4655"></div>
+              </div>
+              <div class="two">
+                <div class="field" id="fPhone"><label for="phone">Mobile</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="04xx xxx xxx"></div>
+                <div class="field" id="fEmail"><label for="email">Email <small>(optional)</small></label><input type="email" id="email" name="email" autocomplete="email"></div>
+              </div>
+              <p class="err" id="err3">Please add your name, a 4-digit postcode and a valid mobile.</p>
+              <button type="submit" class="btn btn-cta btn-block" id="submitBtn">Send my free quote <svg class="i"><use href="#i-arrow"/></svg></button>
+              <p class="form-foot"><svg class="i"><use href="#i-lock"/></svg>We'll call to book your free assessment. No spam.</p>
+            </div>
+
+            <!-- attribution -->
+            <input type="hidden" name="calc_bill"><input type="hidden" name="calc_saving_year">
+            <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
+            <input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid">
+            <input type="hidden" name="landing_page">
+          </form>
+        </div>
+        <div class="proof">
+          <span><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>Rated Excellent · 38 Google reviews</span>
+          <span><svg class="i"><use href="#i-users"/></svg>No subcontractors</span>
+          <span><svg class="i"><use href="#i-award"/></svg>30+ years experience</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST BAND (peeks under the hero, never animated) ================= -->
+<div class="trust band">
+  <div class="wrap">
+    <p class="trust-label">Accredited and installing brands you trust</p>
+    <div class="trust-row">
+      <img class="acc" src="images/accreditations.png" alt="Master Electricians member, Solar Accreditation Australia and industry accreditations" width="1396" height="179">
+      <div class="brands">
+        <img src="images/brand-jinko.png" alt="Jinko Solar" width="385" height="208" loading="lazy">
+        <img src="images/brand-rec.png" alt="REC Solar" width="385" height="208" loading="lazy">
+        <img src="images/brand-sungrow.png" alt="Sungrow" width="380" height="206" loading="lazy">
+        <img src="images/brand-sma.png" alt="SMA" width="945" height="585" loading="lazy">
+        <img src="images/brand-victron.png" alt="Victron Energy" width="384" height="206" loading="lazy">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PROBLEM ================= -->
+<section class="soft">
+  <div class="wrap prob">
+    <div class="prob-copy reveal">
+      <span class="eyebrow">The problem</span>
+      <h2>Your power bill isn't going to fix itself.</h2>
+      <p class="lead">If you're opening a $600, $800 or $1,000+ bill every quarter, you're not imagining it. Here's what's driving it up.</p>
+      <a class="btn btn-ghost" href="#calculator">See what you could save <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="cards-3">
+      <article class="pain reveal">
+        <span class="num">01</span>
+        <div class="pi"><svg class="i"><use href="#i-trend"/></svg></div>
+        <h3>Prices keep climbing</h3>
+        <p>Electricity prices have jumped in recent years, and every increase lands straight on your quarterly bill.</p>
+      </article>
+      <article class="pain reveal d1">
+        <span class="num">02</span>
+        <div class="pi"><svg class="i"><use href="#i-moon"/></svg></div>
+        <h3>You use most power after dark</h3>
+        <p>Cooking, air con, hot water and TV all run in the evening, when you're buying every kWh from the grid.</p>
+      </article>
+      <article class="pain reveal d2">
+        <span class="num">03</span>
+        <div class="pi"><svg class="i"><use href="#i-plug"/></svg></div>
+        <h3>Exporting solar pays peanuts</h3>
+        <p>Selling power back to the grid earns a fraction of what you pay to buy it. Without a battery, that surplus is mostly wasted.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AGITATE ================= -->
+<section>
+  <div class="wrap two-col">
+    <div class="media reveal">
+      <img src="images/sparky-meterbox.jpg" alt="East Coast electrician working on a home meter box" width="1050" height="1400" loading="lazy" style="object-position:center 35%">
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">Why most people put it off</span>
+      <h2>And getting a solar quote can feel like a minefield.</h2>
+      <p class="lead" style="margin-top:1rem">Most homeowners know solar makes sense. What stops them is the process:</p>
+      <ul class="xlist">
+        <li><span class="xi"><svg class="i"><use href="#i-x"/></svg></span>Door-knockers and call centres chasing a commission</li>
+        <li><span class="xi"><svg class="i"><use href="#i-x"/></svg></span>Installers you've never met, subcontracted by a company miles away</li>
+        <li><span class="xi"><svg class="i"><use href="#i-x"/></svg></span>Cheap no-name panels with a warranty nobody will honour</li>
+        <li><span class="xi"><svg class="i"><use href="#i-x"/></svg></span>One-size-fits-all systems that ignore how your family uses power</li>
+      </ul>
+      <p class="pivot"><b>We do it the other way.</b> A local team that designs your system around your bill, installs it ourselves, and is still here when you need us.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFFER / SOLUTION ================= -->
+<section class="soft" id="offer">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The solution</span>
+      <h2>A system built around your bill, installed by our own sparkies</h2>
+      <p class="lead">Every quote starts with your real power usage, not a sales script. Here's everything included.</p>
+    </div>
+
+    <div class="two-col">
+      <div class="offer reveal">
+        <div class="offer-head"><b>Your free solar &amp; battery assessment</b><span>$0 · No obligation</span></div>
+        <ul class="olist">
+          <li><span class="ci"><svg class="i"><use href="#i-check"/></svg></span><div><b>On-site assessment and bill review</b><small>We check your roof, switchboard and past bills to work out what will genuinely save you money.</small></div></li>
+          <li><span class="ci"><svg class="i"><use href="#i-check"/></svg></span><div><b>A system designed for your home</b><small>Panels, inverter and battery sized to your usage, roof and budget. Nothing you don't need.</small></div></li>
+          <li><span class="ci"><svg class="i"><use href="#i-check"/></svg></span><div><b>Quality brands you can trust</b><small>Jinko and REC panels, Sungrow and SMA inverters, and proven battery options.</small></div></li>
+          <li><span class="ci"><svg class="i"><use href="#i-check"/></svg></span><div><b>Installed by our in-house team</b><small>Licensed electricians on our own payroll. We never hand your job to subcontractors.</small></div></li>
+          <li><span class="ci"><svg class="i"><use href="#i-check"/></svg></span><div><b>Warranties and flexible payment plans</b><small>Comprehensive installation warranties, plus payment options so your savings help cover the system.</small></div></li>
+        </ul>
+        <div class="offer-cta">
+          <a class="btn btn-cta btn-block" href="#quote" data-track="cta_offer">Claim my free assessment <svg class="i"><use href="#i-arrow"/></svg></a>
+          <p>Takes 30 seconds. We'll call to book a time that suits you.</p>
+        </div>
+      </div>
+      <div class="media reveal d1">
+        <img src="images/inverter-battery-install.jpg" alt="East Coast electrician installing an inverter and battery in a shed" width="1400" height="1050" loading="lazy">
+        <div class="badge"><span class="bi"><svg class="i"><use href="#i-battery"/></svg></span><div><b>Standalone battery installs</b>usually done in a single day</div></div>
+      </div>
+    </div>
+
+    <div class="gal-head reveal">
+      <h3>Recent installs across the Fraser Coast</h3>
+      <p>Homes, sheds, farms and businesses. All installed by our own team.</p>
+    </div>
+    <!-- 4 cols x 2 rows = 8 cells: wide(2) + tall(2) + 4 singles = 8 -->
+    <div class="gal-grid reveal">
+      <figure class="wide"><img src="images/roof-panels.jpg" alt="Solar panels on a metal roof" width="1400" height="1050" loading="lazy"><figcaption>Residential rooftop</figcaption></figure>
+      <figure class="tall"><img src="images/sparky-pole.jpg" alt="Electrician working on a power pole" width="930" height="1400" loading="lazy" style="object-position:center 30%"><figcaption>In-house electricians</figcaption></figure>
+      <figure><img src="images/shed-solar-drone.jpg" alt="Aerial view of solar panels on a shed roof" width="1400" height="1047" loading="lazy"><figcaption>Shed system</figcaption></figure>
+      <figure><img src="images/ground-mount.jpg" alt="Ground-mounted solar array beside a shed" width="1400" height="1050" loading="lazy"><figcaption>Ground mount</figcaption></figure>
+      <figure><img src="images/commercial-solar-sunset.jpg" alt="Large commercial solar roof at sunset" width="1400" height="1050" loading="lazy"><figcaption>Commercial</figcaption></figure>
+      <figure><img src="images/van.jpg" alt="East Coast Electrical and Solar work van" width="1400" height="1050" loading="lazy"><figcaption>Local to Tinana</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CALCULATOR ================= -->
+<section class="calc-sec" id="calculator">
+  <div class="wrap calc">
+    <div class="reveal">
+      <span class="eyebrow">Savings calculator</span>
+      <h2>How much could you save?</h2>
+      <p class="lead" style="margin-top:1rem;color:#c3cfdd">Enter what you pay per quarter. We'll estimate your new bill with solar, or solar plus a battery.</p>
+
+      <div class="calc-in">
+        <label class="big" for="billIn">Your quarterly power bill</label>
+        <div class="money"><span>$</span><input type="text" id="billIn" inputmode="numeric" value="650" aria-describedby="calcFine"><em>per quarter</em></div>
+        <input type="range" id="billRange" min="150" max="2500" step="10" value="650" aria-label="Quarterly power bill slider">
+        <div class="range-lbl"><span>$150</span><span>$2,500+</span></div>
+        <div class="seg" role="radiogroup" aria-label="System type">
+          <label><input type="radio" name="sys" value="solar"><span><svg class="i"><use href="#i-sun"/></svg>Solar only</span></label>
+          <label><input type="radio" name="sys" value="battery" checked><span><svg class="i"><use href="#i-zap"/></svg>Solar + battery</span></label>
+        </div>
+      </div>
+      <p class="fine" id="calcFine">Estimate only. Assumes a ~$110/quarter supply charge and 32c/kWh usage rate, with solar covering about 55% of usage charges (about 85% with a battery). Your free assessment uses your real bills, roof and tariff.</p>
+    </div>
+
+    <div class="calc-out reveal d1" aria-live="polite">
+      <div class="bars">
+        <div class="bar-row"><div class="bl"><span>Your bill now</span><b id="oNow">$650 / qtr</b></div><div class="bar now"><i></i></div></div>
+        <div class="bar-row"><div class="bl"><span id="oNewLbl">With solar + battery</span><b id="oNew">$0 / qtr</b></div><div class="bar new"><i id="oNewBar"></i></div></div>
+      </div>
+      <div class="save">
+        <small>You could save around</small>
+        <strong><span>$</span><b id="oYear">0</b><span> / year</span></strong>
+        <p><b id="oQtr">$0</b> every quarter · <b id="oTen">$0</b> over 10 years</p>
+      </div>
+      <div class="rec">Suggested starting point:
+        <span class="chip"><svg class="i"><use href="#i-sun"/></svg><span id="oKw">6.6 kW solar</span></span>
+        <span class="chip" id="oBattChip"><svg class="i"><use href="#i-battery"/></svg><span id="oKwh">10 kWh battery</span></span>
+      </div>
+      <a class="btn btn-cta btn-block" href="#quote" id="calcCta" data-track="cta_calculator">Get my exact savings quote <svg class="i"><use href="#i-arrow"/></svg></a>
+      <p class="fine" style="text-align:center">Free, no-obligation assessment based on your actual bills.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BENEFITS ================= -->
+<section>
+  <div class="wrap two-col">
+    <div class="media tall-crop reveal">
+      <img src="images/team-industrial.jpg" alt="Two East Coast electricians working on site" width="1050" height="1400" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">What changes after install day</span>
+      <h2>More than just a smaller bill</h2>
+      <div class="ben-grid">
+        <div class="ben"><span class="bi"><svg class="i"><use href="#i-dollar"/></svg></span><div><h3>Lower bills from the first quarter</h3><p>Every kWh your panels make is one you don't buy from the grid.</p></div></div>
+        <div class="ben"><span class="bi"><svg class="i"><use href="#i-moon"/></svg></span><div><h3>Run your evenings on sunshine</h3><p>A battery stores the daytime surplus for when your family is home.</p></div></div>
+        <div class="ben"><span class="bi"><svg class="i"><use href="#i-shield"/></svg></span><div><h3>Less exposed to price rises</h3><p>The more power you make yourself, the less the next price hike hurts.</p></div></div>
+        <div class="ben"><span class="bi"><svg class="i"><use href="#i-zap"/></svg></span><div><h3>Backup when the grid drops out</h3><p>Choose a backup-ready battery and keep the essentials running.</p></div></div>
+        <div class="ben"><span class="bi"><svg class="i"><use href="#i-home"/></svg></span><div><h3>A more appealing home</h3><p>Solar and battery are a real drawcard if you ever sell or lease.</p></div></div>
+        <div class="ben"><span class="bi"><svg class="i"><use href="#i-users"/></svg></span><div><h3>Locals who answer the phone</h3><p>Based in Tinana and still here long after install day.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>From enquiry to switched on in four steps</h2>
+    </div>
+    <div class="cards-4">
+      <div class="stepc reveal"><span class="n">1</span><h3>Free consultation</h3><p>Fill in the form. We'll call to learn about your home and book a free on-site assessment.</p></div>
+      <div class="stepc reveal d1"><span class="n">2</span><h3>Custom design</h3><p>We design a system for your roof and energy use, with a clear quote and no surprises.</p></div>
+      <div class="stepc reveal d2"><span class="n">3</span><h3>Seamless install</h3><p>Our in-house electricians install it with minimal disruption to your day.</p></div>
+      <div class="stepc reveal d3"><span class="n">4</span><h3>Ongoing support</h3><p>Maintenance and repairs so your system keeps performing for years.</p></div>
+    </div>
+    <div class="center-cta reveal">
+      <a class="btn btn-cta" href="#quote" data-track="cta_process">Start step 1: get my free quote <svg class="i"><use href="#i-arrow"/></svg></a>
+      <p>Or call us on <a href="tel:1300239998" data-track="call_process"><b>1300 239 998</b></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <div class="wrap rev">
+    <div class="rev-aside reveal">
+      <div>
+        <span class="eyebrow">Reviews</span>
+        <h2>What locals say</h2>
+        <p>Real Google reviews from homes and businesses we've worked with.</p>
+      </div>
+      <div class="gbadge">
+        <svg class="g" aria-hidden="true"><use href="#i-g"/></svg>
+        <div><b>Excellent</b><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><br><small>Based on 38 Google reviews</small></div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <figure class="rcard reveal"><span class="rtag">Solar install</span><blockquote>“Thrilled with the exceptional service from East Coast Electrical! They installed solar panels and touchpoint lights at my place, and the results are outstanding. The team was professional, efficient and on time.”</blockquote><figcaption class="rwho"><span class="av" style="background:#1c3a5e">D</span><div><b>Danielle Pickles</b><small><svg aria-hidden="true"><use href="#i-g"/></svg>Google review</small></div></figcaption></figure>
+      <figure class="rcard reveal d1"><span class="rtag">Off-grid system</span><blockquote>“The entire team… made our off grid install a much easier process than I could have expected. Each phase dealing with the team has been stress free; from designing a system, ordering, changing install plans… super accommodating, professional and knowledgeable.”</blockquote><figcaption class="rwho"><span class="av" style="background:#5e7d2a">N</span><div><b>Nicole Greiner</b><small><svg aria-hidden="true"><use href="#i-g"/></svg>Google review</small></div></figcaption></figure>
+      <figure class="rcard reveal d2"><span class="rtag">Panel replacement</span><blockquote>“They arrived @ the scheduled time both times they were to attend our home to remove old solar &amp; then install the new ones. The 3 technicians we dealt with were lovely young men, very polite &amp; couldn't do enough for us.”</blockquote><figcaption class="rwho"><span class="av" style="background:#c2572f">D</span><div><b>Doreen Driver</b><small><svg aria-hidden="true"><use href="#i-g"/></svg>Google review</small></div></figcaption></figure>
+      <figure class="rcard reveal"><span class="rtag">Solar install</span><blockquote>“From booking to installation of solar panels everything was perfect, a great company to deal with.”</blockquote><figcaption class="rwho"><span class="av" style="background:#3a6ea5">H</span><div><b>Helen Muldeary</b><small><svg aria-hidden="true"><use href="#i-g"/></svg>Google review</small></div></figcaption></figure>
+      <figure class="rcard reveal d1"><span class="rtag">Hail damage</span><blockquote>“They were very efficient and prompt… We had old solar panel removed due to hail damage and we had new modern panels installed. I would recommend this company to anyone.”</blockquote><figcaption class="rwho"><span class="av" style="background:#7a4fa0">P</span><div><b>Peter Edwards</b><small><svg aria-hidden="true"><use href="#i-g"/></svg>Google review</small></div></figcaption></figure>
+      <figure class="rcard reveal d2"><span class="rtag">Repeat customer</span><blockquote>“Couldn't ask for better service. Ryan and his team delivered a quality product and on time. Will definitely be using them again.”</blockquote><figcaption class="rwho"><span class="av" style="background:#0f7b6c">J</span><div><b>Jo Kennedy</b><small><svg aria-hidden="true"><use href="#i-g"/></svg>Google review</small></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="soft" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Straight answers</h2>
+    </div>
+    <div class="faq reveal">
+      <details open><summary>How much does solar and battery cost?<svg class="i"><use href="#i-chev"/></svg></summary><p>It depends on your roof, your usage and the gear you choose, which is why we quote after a free assessment rather than guessing over the phone. Government incentives can reduce the upfront cost of eligible systems, and we offer flexible payment plans.</p></details>
+      <details><summary>Do I really need a battery?<svg class="i"><use href="#i-chev"/></svg></summary><p>Not always. Solar alone suits homes that use a lot of power during the day. If most of your usage is in the evening, a battery lets you use your own solar instead of buying grid power. We'll show you the numbers both ways.</p></details>
+      <details><summary>I already have solar. Can you add a battery?<svg class="i"><use href="#i-chev"/></svg></summary><p>Yes. We install batteries on existing systems and will check whether your current panels and inverter are worth keeping or upgrading.</p></details>
+      <details><summary>Who will actually install my system?<svg class="i"><use href="#i-chev"/></svg></summary><p>Our own licensed electricians (Electrical Contractor Licence 83569). We don't use subcontractors.</p></details>
+      <details><summary>How long does installation take?<svg class="i"><use href="#i-chev"/></svg></summary><p>Standalone battery installs usually take a single day. For full solar systems we'll give you a clear timeline in your quote, and we work to keep disruption to a minimum.</p></details>
+      <details><summary>What areas do you service?<svg class="i"><use href="#i-chev"/></svg></summary><p>We're based in Tinana and service the Fraser Coast and surrounds, with work across much of Queensland. Pop your postcode in the form and we'll confirm.</p></details>
+      <details><summary>What warranties do I get?<svg class="i"><use href="#i-chev"/></svg></summary><p>Manufacturer warranties on your panels, inverter and battery, plus our own comprehensive installation warranty on the work we do.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+  <div class="final-img"><img src="images/van.jpg" alt="East Coast Electrical and Solar van on site" width="1400" height="1050" loading="lazy"></div>
+  <div class="wrap">
+    <div class="final-copy reveal">
+      <span class="eyebrow">Free, no-obligation assessment</span>
+      <h2>Ready to stop overpaying for power?</h2>
+      <p class="lead" style="color:#c3cfdd">Tell us a little about your home and we'll show you exactly what solar and battery would save you.</p>
+      <div class="final-btns">
+        <a class="btn btn-cta" href="#quote" data-track="cta_final">Get my free quote <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="tel:1300239998" data-track="call_final"><svg class="i"><use href="#i-phone"/></svg>1300 239 998</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="images/logo-white.png" alt="East Coast Electrical and Solar" width="724" height="609" loading="lazy">
+        <p>Local solar, battery and electrical specialists for homes and businesses across the Fraser Coast.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:1300239998" data-track="call_footer">1300 239 998</a></li>
+          <li><svg class="i"><use href="#i-pin"/></svg>21 Iindah Rd W, Tinana QLD 4650</li>
+          <li><svg class="i"><use href="#i-clock"/></svg>Mon–Fri, 7am–3pm</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Licensed &amp; insured</h4>
+        <ul>
+          <li><svg class="i"><use href="#i-award"/></svg>Electrical Contractor Lic. 83569</li>
+          <li><svg class="i"><use href="#i-shield"/></svg>ABN 47 621 071 958</li>
+          <li><svg class="i"><use href="#i-users"/></svg>In-house team, no subcontractors</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span id="yr">2026</span> East Coast Electrical and Solar</span>
+      <span><a href="https://www.eastcoast-electrical.com.au/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a class="bar-item bar-call" href="tel:1300239998" data-track="call_sticky"><svg class="i"><use href="#i-phone"/></svg>Call</a>
+  <a class="bar-item btn btn-cta" href="#quote" data-track="cta_sticky">Get my free quote <svg class="i"><use href="#i-arrow"/></svg></a>
+</nav>
+
+<script>
+/* ================= CONFIG ================= */
+// Where leads are POSTed as JSON (Zapier/Make webhook, GHL, CRM). Leave empty for demo mode.
+const FORM_ENDPOINT = "";
+const THANK_YOU_URL = "thank-you.html";
+
+window.dataLayer = window.dataLayer || [];
+const track = (event, data) => {
+  window.dataLayer.push(Object.assign({ event }, data || {}));
+  if (typeof window.fbq === 'function' && event !== 'generate_lead') window.fbq('trackCustom', event, data || {});
+};
+const $ = id => document.getElementById(id);
+$('yr').textContent = new Date().getFullYear();
+
+/* ---------- header shadow ---------- */
+const topBar = $('top');
+const onScroll = () => topBar.classList.toggle('scrolled', scrollY > 8);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* ---------- reveal: on-screen at load shows instantly; only below-the-fold animates ---------- */
+(function(){
+  const els = [...document.querySelectorAll('.reveal')];
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  document.documentElement.classList.add('no-anim');
+  els.forEach(e => { if (e.getBoundingClientRect().top < innerHeight) e.classList.add('in'); });
+  requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.remove('no-anim')));
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(e => { if (!e.classList.contains('in')) io.observe(e); });
+})();
+
+/* ---------- VSL facade ---------- */
+document.querySelectorAll('.video').forEach(v => {
+  v.querySelector('.video-facade').addEventListener('click', () => {
+    const src = v.dataset.video || '';
+    if (!src || src.includes('YOUR_VIDEO_ID')) { v.querySelector('.video-note').style.display = 'block'; return; }
+    const f = document.createElement('iframe');
+    f.src = src + (src.includes('?') ? '&' : '?') + 'autoplay=1&rel=0&playsinline=1';
+    f.title = 'East Coast Electrical and Solar video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    v.innerHTML = ''; v.appendChild(f);
+    track('video_play');
+  });
+});
+
+/* ---------- 3-step form ---------- */
+const form = $('leadForm');
+const steps = form.querySelectorAll('.step');
+const show = (id, on) => $(id).classList.toggle('show', on);
+function goStep(n, focus){
+  steps.forEach(s => s.classList.toggle('active', s.dataset.step == n));
+  $('bar').style.width = (n / 3 * 100) + '%';
+  $('stepLabel').textContent = 'Step ' + n + ' of 3';
+  if (focus) { const f = form.querySelector('.step.active input:not([type=hidden])'); f && f.focus({ preventScroll: true }); }
+}
+
+// attribution
+(function(){
+  const p = new URLSearchParams(location.search);
+  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','fbclid'].forEach(k => {
+    const el = form.elements[k]; if (el && p.get(k)) el.value = p.get(k);
+  });
+  form.elements.landing_page.value = location.href.split('?')[0];
+})();
+
+// step 1 auto-advances on pick
+form.querySelectorAll('input[name=interest]').forEach(r => r.addEventListener('change', () => {
+  show('err1', false);
+  track('lead_step_1', { interest: r.value });
+  setTimeout(() => goStep(2), 220);
+}));
+$('to2').addEventListener('click', () => {
+  const ok = !!form.querySelector('input[name=interest]:checked');
+  show('err1', !ok); if (ok) goStep(2);
+});
+form.querySelectorAll('input[name=owner]').forEach(r => r.addEventListener('change', () => show('renterNote', r.value === 'No' && r.checked)));
+$('to3').addEventListener('click', () => {
+  const bill = form.querySelector('input[name=bill]:checked');
+  const owner = form.querySelector('input[name=owner]:checked');
+  show('err2', !(bill && owner));
+  if (!bill || !owner) return;
+  track('lead_step_2', { bill: bill.value, owner: owner.value });
+  goStep(3, true);
+});
+form.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', () => goStep(+b.dataset.back)));
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = $('name').value.trim();
+  const pc = $('postcode').value.trim();
+  const digits = $('phone').value.replace(/\D/g, '');
+  const email = $('email').value.trim();
+  const nameOk = name.length >= 2, pcOk = /^\d{4}$/.test(pc), phoneOk = digits.length >= 8 && digits.length <= 12;
+  const emailOk = !email || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  $('fName').classList.toggle('invalid', !nameOk);
+  $('fPost').classList.toggle('invalid', !pcOk);
+  $('fPhone').classList.toggle('invalid', !phoneOk);
+  $('fEmail').classList.toggle('invalid', !emailOk);
+  show('err3', !(nameOk && pcOk && phoneOk && emailOk));
+  if (!nameOk || !pcOk || !phoneOk || !emailOk) return;
+
+  const btn = $('submitBtn'); btn.disabled = true; btn.textContent = 'Sending…';
+  const data = Object.fromEntries(new FormData(form).entries());
+  data.qualified = data.owner === 'Yes' && data.bill !== 'Under $400' ? 'yes' : 'review';
+  track('generate_lead', { interest: data.interest, bill: data.bill, owner: data.owner });
+  try {
+    if (FORM_ENDPOINT) await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+  } catch (err) { /* still continue: the thank-you page shows the phone number */ }
+  try { sessionStorage.setItem('ece_lead', JSON.stringify({ name: data.name, interest: data.interest })); } catch (_) {}
+  location.href = THANK_YOU_URL;
+});
+
+/* ---------- savings calculator ---------- */
+const SUPPLY = 110, RATE = 0.32, SUN_HRS = 4.0;
+const KW = [5, 6.6, 8, 10, 13.2, 15, 20], KWH = [5, 10, 13.5, 16, 20, 25, 30];
+const snap = (v, list) => list.find(x => x >= v) || list[list.length - 1];
+const money = n => '$' + Math.round(n).toLocaleString('en-AU');
+const billIn = $('billIn'), billRange = $('billRange');
+let calcState = {};
+
+function animateNum(el, to){
+  const from = +(el.dataset.v || 0); el.dataset.v = to;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = Math.round(to).toLocaleString('en-AU'); return; }
+  const t0 = performance.now(), d = 500;
+  const tick = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = Math.round(from + (to - from) * e).toLocaleString('en-AU'); if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+function calc(){
+  const raw = parseInt(billIn.value.replace(/\D/g, ''), 10);
+  const q = Math.max(150, Math.min(10000, isNaN(raw) ? 0 : raw));
+  const battery = document.querySelector('input[name=sys]:checked').value === 'battery';
+  const supply = Math.min(SUPPLY, q * 0.35);
+  const usage = q - supply;
+  const save = usage * (battery ? 0.85 : 0.55);
+  const nb = q - save;
+  const daily = usage / RATE / 91;
+  const kw = snap(daily * (battery ? 1.25 : 0.9) / SUN_HRS, KW);
+  const kwh = snap(daily * 0.55, KWH);
+
+  $('oNow').textContent = money(q) + ' / qtr';
+  $('oNew').textContent = money(nb) + ' / qtr';
+  $('oNewLbl').textContent = battery ? 'With solar + battery' : 'With solar';
+  $('oNewBar').style.width = Math.max(4, nb / q * 100) + '%';
+  animateNum($('oYear'), save * 4);
+  $('oQtr').textContent = money(save);
+  $('oTen').textContent = money(save * 40);
+  $('oKw').textContent = kw + ' kW solar';
+  $('oKwh').textContent = kwh + ' kWh battery';
+  $('oBattChip').style.display = battery ? '' : 'none';
+  billRange.style.setProperty('--fill', ((Math.min(2500, q) - 150) / (2500 - 150) * 100) + '%');
+  calcState = { q, battery, yearly: Math.round(save * 4) };
+}
+billIn.addEventListener('input', () => {
+  const v = parseInt(billIn.value.replace(/\D/g, ''), 10);
+  billIn.value = isNaN(v) ? '' : v;
+  if (!isNaN(v)) billRange.value = Math.min(2500, Math.max(150, v));
+  calc();
+});
+billIn.addEventListener('blur', () => { if (!billIn.value || +billIn.value < 150) { billIn.value = 150; billRange.value = 150; calc(); } });
+billRange.addEventListener('input', () => { billIn.value = billRange.value; calc(); });
+document.querySelectorAll('input[name=sys]').forEach(r => r.addEventListener('change', calc));
+calc();
+
+// calculator CTA carries the numbers into the form
+$('calcCta').addEventListener('click', () => {
+  const { q, battery, yearly } = calcState;
+  const band = q < 400 ? 'Under $400' : q < 700 ? '$400-$700' : q < 1000 ? '$700-$1,000' : '$1,000+';
+  const b = form.querySelector('input[name=bill][value="' + band + '"]'); if (b) b.checked = true;
+  const i = form.querySelector('input[name=interest][value="' + (battery ? 'Solar + battery' : 'Solar panels') + '"]'); if (i) i.checked = true;
+  form.elements.calc_bill.value = q; form.elements.calc_saving_year.value = yearly;
+  track('calculator_cta', { bill: q, yearly_saving: yearly });
+  goStep(2);
+});
+
+/* ---------- CTA tracking ---------- */
+document.querySelectorAll('[data-track]').forEach(a => a.addEventListener('click', () => track('cta_click', { id: a.dataset.track })));
+
+/* ---------- FAQ: one open at a time ---------- */
+document.querySelectorAll('.faq details').forEach(d => d.addEventListener('toggle', () => {
+  if (d.open) document.querySelectorAll('.faq details').forEach(o => { if (o !== d) o.open = false; });
+}));
+
+/* ---------- sticky bar hides while the form is on screen ---------- */
+(function(){
+  const bar = $('mbar'), target = $('quote');
+  if (!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(([en]) => bar.classList.toggle('hide', en.isIntersecting), { threshold: 0 }).observe(target);
+})();
+</script>
+</body>
+</html>
