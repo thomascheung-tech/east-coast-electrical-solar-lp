@@ -9,11 +9,34 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<!--
-  CONVERSION TRACKING: this page only loads after a completed form,
-  so fire the Meta "Lead" event here, e.g. fbq('track', 'Lead');
-  Paste the pixel base code + Lead event below this comment.
--->
+<!-- Meta Pixel: East Coast Electrical and Solar (1723389502303227) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+(function(){
+  var lead = null; try { lead = JSON.parse(sessionStorage.getItem('ece_lead') || 'null'); } catch (_) {}
+  var am = {};
+  if (lead) {
+    if (lead.name) am.fn = String(lead.name).trim().split(/\s+/)[0].toLowerCase();
+    if (lead.email) am.em = String(lead.email).trim().toLowerCase();
+    if (lead.phone) { var d = String(lead.phone).replace(/\D/g, ''); if (d.charAt(0) === '0') d = '61' + d.slice(1); am.ph = d; }
+    if (lead.postcode) am.zp = String(lead.postcode).trim();
+    am.country = 'au';
+  }
+  fbq('init', '1723389502303227', am);
+  fbq('track', 'PageView');
+  // Lead fires only after a real form submission, and only once (refreshes don't double count)
+  if (lead && lead.id && sessionStorage.getItem('ece_lead_tracked') !== lead.id) {
+    fbq('track', 'Lead', { content_name: 'Solar quote', content_category: lead.interest || '', bill: lead.bill || '', qualified: lead.qualified || '' }, { eventID: lead.id });
+    try { sessionStorage.setItem('ece_lead_tracked', lead.id); } catch (_) {}
+  }
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1723389502303227&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
 <style>
 :root{--maxw:1200px;--gutter:24px;--r-sm:10px;--r-md:15px;--r-pill:100px;--ease:cubic-bezier(.22,.61,.36,1);
   --navy:#1c3a5e;--navy-dd:#0b1a2c;--green:#7a9c3e;--green-d:#5e7d2a;--green-soft:#eef5e3;--lime:#a6d843;--lime-2:#8cc12f;--lime-glow:156,206,60;

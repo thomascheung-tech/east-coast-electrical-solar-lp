@@ -12,10 +12,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="images/van-solar-farm.jpg">
-<!--
-  META PIXEL: paste the base pixel code here (PageView only).
-  The "Lead" conversion fires on thank-you.html, which only loads after a completed form.
--->
+<!-- Meta Pixel: East Coast Electrical and Solar (1723389502303227) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1723389502303227');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1723389502303227&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+<!-- The "Lead" conversion fires on thank-you.html, which only loads after a completed form. -->
 <style>
 /* =========================================================================
    Tokens. Layout values follow the lander-proportions system:
@@ -1082,7 +1091,8 @@ form.addEventListener('submit', async e => {
       await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), keepalive: true, signal: ctrl.signal });
     }
   } catch (err) { /* still continue: the thank-you page shows the phone number */ }
-  try { sessionStorage.setItem('ece_lead', JSON.stringify({ name: data.name, interest: data.interest })); } catch (_) {}
+  // name/phone/email/postcode go to the thank-you page for Meta advanced matching (the pixel hashes them before sending)
+  try { sessionStorage.setItem('ece_lead', JSON.stringify({ name: data.name, interest: data.interest, phone: data.phone, email: data.email, postcode: data.postcode, bill: data.bill, qualified: data.qualified, id: 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8) })); } catch (_) {}
   location.href = THANK_YOU_URL;
 });
 
