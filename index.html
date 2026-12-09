@@ -658,6 +658,8 @@ footer{background:#081422;color:#8ea0b5;font-size:.9rem;padding:3.6rem 0 0}
             <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
             <input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid">
             <input type="hidden" name="landing_page">
+            <!-- honeypot: hidden from people, bots fill it and get silently dropped -->
+            <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off" style="font-size:16px"></label></div>
           </form>
         </div>
         <div class="proof">
@@ -970,7 +972,7 @@ footer{background:#081422;color:#8ea0b5;font-size:.9rem;padding:3.6rem 0 0}
 <script>
 /* ================= CONFIG ================= */
 // Where leads are POSTed as JSON (Zapier/Make webhook, GHL, CRM). Leave empty for demo mode.
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "/api/lead";  // Vercel function: emails each lead via Resend
 const THANK_YOU_URL = "thank-you.html";
 
 window.dataLayer = window.dataLayer || [];
@@ -1075,7 +1077,10 @@ form.addEventListener('submit', async e => {
   data.qualified = data.owner === 'Yes' && data.bill !== 'Under $400' ? 'yes' : 'review';
   track('generate_lead', { interest: data.interest, bill: data.bill, owner: data.owner });
   try {
-    if (FORM_ENDPOINT) await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+    if (FORM_ENDPOINT) {
+      const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 8000);
+      await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), keepalive: true, signal: ctrl.signal });
+    }
   } catch (err) { /* still continue: the thank-you page shows the phone number */ }
   try { sessionStorage.setItem('ece_lead', JSON.stringify({ name: data.name, interest: data.interest })); } catch (_) {}
   location.href = THANK_YOU_URL;
