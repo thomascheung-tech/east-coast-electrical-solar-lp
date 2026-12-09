@@ -12,6 +12,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="images/van-solar-farm.jpg">
+<!-- Google tag (gtag.js): GA4 G-061VCMJX29 + Google Ads AW-18326303849 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-061VCMJX29"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-061VCMJX29');
+gtag('config', 'AW-18326303849', { allow_enhanced_conversions: true });
+</script>
+<!-- End Google tag -->
 <!-- Meta Pixel: East Coast Electrical and Solar (1723389502303227) -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -985,9 +995,19 @@ const FORM_ENDPOINT = "/api/lead";  // Vercel function: emails each lead via Res
 const THANK_YOU_URL = "thank-you.html";
 
 window.dataLayer = window.dataLayer || [];
+const GA4_NAMES = { VideoStart: 'vsl_start' };  // GA4 wants snake_case
+const ADS_CALL = 'AW-18326303849/Nwo5COCihNwcEOno1KJE';               // existing "call button click" conversion
 const track = (event, data) => {
   window.dataLayer.push(Object.assign({ event }, data || {}));
-  if (typeof window.fbq === 'function' && event !== 'generate_lead') window.fbq('trackCustom', event, data || {});
+  if (event === 'generate_lead') return;  // Lead / generate_lead / Ads conversion fire on thank-you.html, once per real submit
+  if (typeof window.fbq === 'function') window.fbq('trackCustom', event, data || {});
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', GA4_NAMES[event] || event, data || {});
+    if (event === 'cta_click' && data && /^call_/.test(data.id)) {
+      window.gtag('event', 'call_button_clicks', { link_id: data.id });
+      window.gtag('event', 'conversion', { send_to: ADS_CALL });
+    }
+  }
 };
 const $ = id => document.getElementById(id);
 $('yr').textContent = new Date().getFullYear();
