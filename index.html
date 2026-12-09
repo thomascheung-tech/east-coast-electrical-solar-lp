@@ -1021,7 +1021,8 @@ document.querySelectorAll('.video').forEach(v => {
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     f.allowFullscreen = true;
     v.innerHTML = ''; v.appendChild(f);
-    track('video_play');
+    // Meta custom event "VideoStart": fires once per visit when the VSL actually starts playing
+    if (!window.__vslStarted) { window.__vslStarted = true; track('VideoStart', { video: 'hero_vsl', content_name: 'Hero VSL' }); }
   });
 });
 
